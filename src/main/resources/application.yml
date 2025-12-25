@@ -1,0 +1,18 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+  datasource:
+    url: jdbc:postgresql://localhost:15432/gas_station_db
+    username: gas_station
+    password: password
+  jpa:
+    hibernate:
+      show_sql: true
+      format_sql: true
+      ddl-auto: update
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+
+

@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16.0
+    ports:
+      - '15432:5432'
+    environment:
+      POSTGRES_USER: gas_station
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: gas_station_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
